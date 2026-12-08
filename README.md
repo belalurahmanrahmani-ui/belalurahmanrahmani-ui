@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://github.com/belalurahmanrahmani-ui/belalurahmanrahmani-ui/blob/main/BelalH.JPG?raw=true" alt="Belalurahman Rahmani" width="180" height="180" />
+</p>
 <h1 align="center">Hi 👋, I'm Belalurahman Rahmani</h1>
 <h3 align="center">Full-Stack Developer from Afghanistan building modern web applications with Next.js, React and ASP.NET Core.</h3>
 
@@ -97,4 +100,4 @@ C++ · Java · React Native (learning)
 
 ---
 
-![Image](https://github.com/belalurahmanrahmani-ui/belalurahmanrahmani-ui/blob/main/BelalH.JPG?raw=true)
+
